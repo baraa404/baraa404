@@ -16,7 +16,7 @@
     <a href="https://wa.me/201064925971"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   </p>
 
-  <p><b>Egypt</b> · GPA <b>3.40/4.0</b> · B.Sc. Computer Science · Expected Jun 2027 · Available for freelance & full-time</p>
+  <p><b>Egypt</b> · GPA <b>3.40/4.0</b> · B.Sc. Computer Science, Misr Higher Institute · Expected Jun 2027 · Available for freelance &amp; full-time</p>
 
 </div>
 
@@ -24,12 +24,13 @@
 
 ## About me
 
-I'm **Baraa Mabrok** — a Flutter developer and UI/UX designer who takes products from Figma to a release people can actually use.
+I'm **Baraa Mabrok** — a Flutter developer and UI/UX designer, and a CS student who loves design and takes products from Figma to a release people can actually use.
 
-I ship production apps (offline-first commerce, community campaigns, nutrition scanning, media CDNs), lead the **IEEE Computer Science Flutter track** for 30+ students, and treat jank as a bug. Arabic + English.
+I build mobile and web apps with Flutter and Next.js, including a live e-commerce app on Google Play (**Rahma Store**) and a full delivery platform (**Waslha**). I'm Technical Organizer at **IEEE MET CSC**, formerly led the Flutter track for 30+ students, and I'm growing into DevOps with Linux, Docker, and AWS. I treat jank as a bug. Arabic + English.
 
-- 🎓 **IEEE CS Chapter** — Instructor & Head of Flutter Track (2025 – Present)
-- 🚀 **DEPI** — Flutter Development Trainee (Jun 2025 – Dec 2025)
+- 🎓 **IEEE MET CSC** — Technical Organizer (Present); formerly Flutter Instructor & Head of Flutter Track (Sep 2025 – Nov 2026)
+- 🏆 **NASA Space Apps Cairo 2026** — Local winner and Global Nominee, team Obsidianite (Nov 2026). Project: [Mars Life Line](https://github.com/baraa404/mars-life-line-game) ([live demo](https://baraa404.github.io/mars-life-line-game/))
+- 🚀 **DEPI** — Flutter Developer intern (Jun 2025 – Dec 2025, remote)
 - 💼 Freelance Flutter developer
 - 🎨 UI/UX in Figma, then every interaction and animation in Flutter
 
@@ -56,7 +57,12 @@ I ship production apps (offline-first commerce, community campaigns, nutrition s
 </p>
 
 <p align="center">
-  <strong>Backend & data</strong><br/>
+  <strong>Web</strong><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,nodejs" alt="web" />
+</p>
+
+<p align="center">
+  <strong>Backend &amp; data</strong><br/>
   <img src="https://skillicons.dev/icons?i=firebase,supabase,postgres,sqlite,nodejs" alt="backend" />
 </p>
 
@@ -70,22 +76,70 @@ I ship production apps (offline-first commerce, community campaigns, nutrition s
 </p>
 
 <p align="center">
-  <strong>Cloud & DevOps</strong><br/>
+  <strong>Cloud &amp; DevOps</strong><br/>
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,nginx,linux" alt="cloud" />
+</p>
+
+<p align="center">
+  Flutter · Dart · Clean Architecture · BLoC · Riverpod · Provider · Supabase · PostgreSQL · Firebase · Next.js · AWS · Docker · DevOps · Linux · REST APIs · Git · Python · JavaScript · Figma
 </p>
 
 ---
 
 ## Experience
 
-**Instructor & Head of Flutter Track** — IEEE Computer Science Chapter · *2025 – Present*  
-Curriculum, weekly workshops (Dart, state management, Firebase), mentoring 30+ students from concept to deploy.
+**Technical Organizer** — IEEE MET CSC · *Present*  
+Formerly Flutter Instructor and Head of Flutter Track (Sep 2025 – Nov 2026): curriculum, weekly workshops (Dart, state management, Firebase), mentoring 30+ students from concept to deploy.
 
-**Flutter Development Trainee** — Digital Egypt Pioneers Initiative (DEPI) · *Jun 2025 – Dec 2025*  
+**Flutter Developer Intern** — Digital Egypt Pioneers Initiative (DEPI) · *Jun 2025 – Dec 2025* · Remote  
 Cross-platform apps with clean architecture, Firebase, BLoC/Provider, REST APIs, production UI.
+
+**CS Teacher** — Roots Academy · *Jun 2025 – Sep 2025*  
+Taught kids computer science, with Python.
 
 **Freelance Flutter Developer** — Independent · *Present*  
 Client and personal products: architecture, UI/UX, APIs, cloud, and store release.
+
+**Competitive Programming** — ACPC · *May 2023 – Sep 2024*  
+C++.
+
+---
+
+## Projects
+
+**[Rahma Store](https://github.com/baraa404/Rahma-Store)** — [Google Play](https://play.google.com/store/apps/details?id=com.rahmastore.app)  
+Flagship offline-first e-commerce app. Riverpod, Supabase, Firebase.
+
+**[Waslha](https://github.com/baraa404/waslha-delivery-app)**  
+Delivery platform: merchant, driver, and sales-rep apps from one Flutter codebase, plus a Next.js admin dashboard.
+
+**[Mars Life Line](https://github.com/baraa404/mars-life-line-game)** — [live demo](https://baraa404.github.io/mars-life-line-game/)  
+A stylized 3D Mars survival game. Restore power, manage life support, and explore with PEBBLE. Built with React, TypeScript, and Three.js.
+
+**[Supporter](https://github.com/baraa404/Supporter)**  
+Community campaigns app (portfolio showcase; closed-source).
+
+**[Tasky](https://github.com/baraa404/Tasky)**  
+Colorful Flutter todo app — folders, themes, onboarding, and local persistence.
+
+**[Healthy Scan](https://github.com/baraa404/Healthy_scan)**  
+DEPI graduation project. Flutter barcode scanner for nutrition and sustainability signals via Open Food Facts.
+
+**[Cloud-Snap](https://github.com/baraa404/Cloud-Snap)**  
+Open-source serverless CDN URL generator for Rahma Store media.
+
+**[News Snap](https://github.com/baraa404/News-Snap)**  
+Dark, minimal Flutter news reader — NewsAPI headlines, search, swipe cards, and in-app WebView.
+
+**[cword](https://github.com/baraa404/Terminal-Spelling-Assistant)** — [PyPI](https://pypi.org/project/cword/)  
+Python terminal spelling and grammar correction package.
+
+---
+
+## Certifications
+
+- GitHub Foundations (Jun 2025)
+- DEPI Flutter internship certificate
 
 ---
 
